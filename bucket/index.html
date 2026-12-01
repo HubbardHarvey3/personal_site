@@ -1,124 +1,201 @@
 <!DOCTYPE html>
 <html lang="en-US">
+<head>
+    <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <head>
-        <title>Building Free Websites or Software Applications for Christ Centered Churches</title>
-        
-        <link rel="stylesheet" type="text/css" href="./style/style.css">
-        <link href="https://fonts.googleapis.com/css?family=Felipa|Raleway|Source+Sans+Pro" rel="stylesheet">
-        <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.12/css/all.css" integrity="sha384-G0fIWCsCzJIMAVNQPfjH08cyYaUtMwjJwqiRKxxE/rx96Uroj1BtIQ6MLJuheaO9" crossorigin="anonymous">
-        
-        
-    </head>
-    
-    <body>
-        <!-------------------NavBar---------------------------->
-        <nav>
-            <h1 class="navH1">H<sup>3</sup></h1>
-            <h1 class="navH1"><a href="https://bbn1.bbnradio.org/english/how-to-get-to-heaven/" target="_blank">Salvation</a></h1>
-        </nav>
-        
-        <!-------------------Graphic Logo---------------------->
-        <div class='graphic'>
-            <div id='sketch-parent'></div>
-            <p class="logo"><span id='logoHide'>H<sup>3</sup></span> Software Development</p>
+    <title>H³ Software Development | Websites &amp; Tech for Churches and Missionaries</title>
+    <meta name="description" content="Websites, sermon streaming and cloud hosting for churches and missionaries, built by a Senior DevOps Engineer.">
+    <meta property="og:title" content="H³ Software Development">
+    <meta property="og:description" content="Websites, sermon streaming and cloud hosting for churches and missionaries.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://hcubedcoder.com/">
+    <meta property="og:image" content="https://hcubedcoder.com/img/projects/222commission.webp">
+    <meta name="theme-color" content="#1f2433">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231f2433'/><text x='50%' y='54%' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-size='34' fill='%23bee3db'>H³</text></svg>">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style/style.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Nav -->
+    <header class="site-nav">
+        <div class="container nav-inner">
+            <a class="brand" href="./index.html">H<sup>3</sup></a>
+            <nav aria-label="Main">
+                <ul class="nav-links">
+                    <li><a href="https://bbn1.bbnradio.org/english/how-to-get-to-heaven/" target="_blank" rel="noopener">How to Get to Heaven</a></li>
+                    <li><a href="#work">Work</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a class="btn btn-small" href="#contact">Contact</a></li>
+                </ul>
+            </nav>
         </div>
-        
-        <!-------------------Header---------------------------->
-        <section>
-            <header>
-                <div>
-                    <p>Matthew 28:19-20,</p>
-                    <ul><em>
-                        <li>19 Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost: </li>
-                        <li>20  Teaching them to observe all things whatsoever I have commanded you: and, lo, I am with you always, even unto the end of the world. Amen. </li></em>
-                    </ul>
-                    
+    </header>
+
+    <main id="main">
+        <!-- Hero -->
+        <section class="hero">
+            <div class="container hero-inner">
+                <div class="hero-text">
+                    <p class="eyebrow">H<sup>3</sup> Software Development</p>
+                    <h1>Websites and tech for churches &amp; missionaries.</h1>
+                    <p class="lead">
+                        I'm a Senior DevOps Engineer who helps fellow believers use technology to spread the Gospel:
+                        simple websites, sermon streaming, cloud hosting, and whatever else your ministry needs.
+                    </p>
+                    <div class="hero-actions">
+                        <a class="btn" href="#work">See the work</a>
+                        <a class="btn btn-ghost" href="#contact">Get in touch</a>
+                    </div>
                 </div>
-            </header>
+                <div class="hero-art" aria-hidden="true">
+                    <div id="sketch-parent"></div>
+                    <span class="hero-art-fallback">H<sup>3</sup></span>
+                </div>
+            </div>
         </section>
-        <!-------------------Parallax---------------------------->
-        <div class="parallax">
-            <h6 class="p-text">As Christians, we are called to spread the news that Christ died for all.  
-		One increasingly important medium we should use is the internet.  
-		I would enjoy the opportunity to help with creating your ministry's website to aid in the 
-		fulfillment of the Great Commission.
-	    	</h6>
+
+        <!-- Verse -->
+        <section class="section section-alt verse">
+            <div class="container narrow">
+                <blockquote>
+                    <p>Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost: Teaching them to observe all things whatsoever I have commanded you: and, lo, I am with you always, even unto the end of the world. Amen.</p>
+                    <cite>Matthew 28:19–20</cite>
+                </blockquote>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="work" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <p class="eyebrow">Selected work</p>
+                    <h2>Ministries I've built for</h2>
+                </div>
+
+                <div class="project-grid">
+                    <article class="project-card">
+                        <a class="project-shot" href="https://cbcmacclenny.org/" target="_blank" rel="noopener">
+                            <img src="./img/projects/cbcmacclenny.webp" alt="Calvary Baptist Church Macclenny homepage" loading="lazy" width="960" height="600">
+                        </a>
+                        <div class="project-body">
+                            <h3>Calvary Baptist Church</h3>
+                            <p class="project-meta">Local church · Macclenny, FL</p>
+                            <p>Church website with service times, ministries, events calendar, online giving and a weekly livestream of services.</p>
+                            <ul class="tags">
+                                <li>WordPress</li>
+                                <li>Livestream</li>
+                                <li>AWS</li>
+                            </ul>
+                            <a class="project-link" href="https://cbcmacclenny.org/" target="_blank" rel="noopener">Visit site <span aria-hidden="true">→</span></a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <a class="project-shot" href="https://www.222commission.org/" target="_blank" rel="noopener">
+                            <img src="./img/projects/222commission.webp" alt="The Hernandez Family, 222 Commission homepage" loading="lazy" width="960" height="600">
+                        </a>
+                        <div class="project-body">
+                            <h3>222 Commission</h3>
+                            <p class="project-meta">Missionaries · Guatemala</p>
+                            <p>Site for the Hernandez family, church planting in the mountain villages of Guatemala. Prayer letter signup, statement of faith and donations.</p>
+                            <ul class="tags">
+                                <li>HTML</li>
+                                <li>CSS</li>
+                                <li>JavaScript</li>
+                            </ul>
+                            <a class="project-link" href="https://www.222commission.org/" target="_blank" rel="noopener">Visit site <span aria-hidden="true">→</span></a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <a class="project-shot" href="https://dodsonsusmilitary.org/" target="_blank" rel="noopener">
+                            <img src="./img/projects/dodsons.webp" alt="The Dodson Family homepage" loading="lazy" width="960" height="600">
+                        </a>
+                        <div class="project-body">
+                            <h3>The Dodson Family</h3>
+                            <p class="project-meta">Missionaries · US Military in Germany</p>
+                            <p>Ministry site for Rob and Lynnell Dodson, serving US military members in Germany. Prayer letters, signup, BMFP profile and donations.</p>
+                            <ul class="tags">
+                                <li>WordPress</li>
+                            </ul>
+                            <a class="project-link" href="https://dodsonsusmilitary.org/" target="_blank" rel="noopener">Visit site <span aria-hidden="true">→</span></a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <a class="project-shot" href="https://sound-doctrineministry.org/" target="_blank" rel="noopener">
+                            <img src="./img/projects/sounddoctrine.webp" alt="Sound Doctrine Ministries homepage" loading="lazy" width="960" height="600">
+                        </a>
+                        <div class="project-body">
+                            <h3>Sound Doctrine</h3>
+                            <p class="project-meta">Radio ministry · Valdosta, GA</p>
+                            <p>Home of the Sound Doctrine radio broadcast with Pastor Rick Hofmeister. Recent broadcasts to listen to, book references and doctrinal statement.</p>
+                            <ul class="tags">
+                                <li>WordPress</li>
+                                <li>Audio</li>
+                            </ul>
+                            <a class="project-link" href="https://sound-doctrineministry.org/" target="_blank" rel="noopener">Visit site <span aria-hidden="true">→</span></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services -->
+        <section id="services" class="section section-alt">
+            <div class="container">
+                <div class="section-head">
+                    <p class="eyebrow">How I can help</p>
+                    <h2>Services</h2>
+                </div>
+                <div class="service-grid">
+                    <div class="service">
+                        <svg class="service-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M8 21h8"/></svg>
+                        <h3>Websites</h3>
+                        <p>Simple, fast sites for churches and missionaries: who you are, what you believe, how to give and how to get in touch.</p>
+                    </div>
+                    <div class="service">
+                        <svg class="service-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3z"/></svg>
+                        <h3>Sermon streaming</h3>
+                        <p>Get Sunday services online with OBS and a low-cost streaming relay, so shut-ins and family far away can join in.</p>
+                    </div>
+                    <div class="service">
+                        <svg class="service-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a5 5 0 1 1 1-9.9A6 6 0 0 1 19 10a4 4 0 0 1-1 8z"/></svg>
+                        <h3>Cloud &amp; hosting</h3>
+                        <p>Hosting, domains, email and certificates set up properly on AWS, with infrastructure as code so it stays maintainable.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="section">
+            <div class="container narrow contact">
+                <p class="eyebrow">Contact</p>
+                <h2>Need help with your ministry's tech?</h2>
+                <p class="lead">Need a simple website, help streaming Sunday sermons, or anything else? Send me an email.</p>
+                <a class="btn" href="mailto:hcubedcoder@gmail.com">hcubedcoder@gmail.com</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; <span id="year">2026</span> H<sup>3</sup> Software Development</p>
+            <ul class="footer-links">
+                <li><a href="#work">Work</a></li>
+                <li><a href="mailto:hcubedcoder@gmail.com">Email</a></li>
+            </ul>
         </div>
-        <!-------------------Services---------------------------->
-        
-        
-        
-        
-        <!-------------------Projects---------------------------->
-        <section id="mainProject">
-            <h1 class="logo">Projects</h1>
-            <!-- <div class="childProject">
-                <a target="_blank" href="http://hcubedcoder.com/DonationTool1">
-                    <div class="pictureDR"></div>
-                </a>    
-                <div>  
-                    <p>Click the thumbnail to download the Donation Tool<br><br>
-			Donation Tool is a simple donation recording application.  The tool is best suited for 
-			small non-profits to digitally record donations.  The application only works on a Windows Operating System at the moment. For instructions on how to run the app, 
-			<a style="color:blue;" href="http://www.hcubedcoder.com/DonationTool2">Click Here</a>
-		    </p>
-                </div>    
-            </div>
-	    <div class="childProject">
-                <a target="_blank" href="http://hcubedcoder.com/DonationTool3">
-                    <div class="pictureDRA"></div>
-                </a>    
-                <div>  
-                    <p> 
-			This thumbnail is a zip folder that contains an Excel Template that can be used to 
-			record donations.  You must already own a version of Excel in order to run the template.
-			<br><br>Instructions for use are included in the downloaded folder.
-		    </p>
-		    <p><br><br>If you need any help using or setting up either the Excel Template or the Donation Tool App, please email hcubedcoder@gmail.com.</p>
-                </div>
-            </div>  -->
-            <div class="childProject">
-                <a target="_blank" href="http://www.222commission.org/">
-                    <div class="pictureMI222"></div>    
-                </a>
-                <div>
-                    <p>Here is a missionary website built using CSS, HTML and Javascript. </p>
-                </div> 
-            </div>
-            <div class="childProject">
-                <a target="_blank" href="https://sound-doctrineministry.org">
-                    <div class="pictureCMS"></div>    
-                </a>
-                <div><p>This link is the homepage to 'Sound Doctrine', a Radio Broadcast Ministry produced by WAFT Radio in Valdosta, GA.  The Pastor is Rick Hofmeister.  The site is a single page application built with Angular and hosted with Node.js on a AWS Lightsail instance</p>
-                </div> 
-            </div>
-	    <!-- <div class="childProject">
-                <a target="_blank" href="http://www.hcubedcoder.com/aws">
-                    <div class="pictureAWS"></div>    
-                </a>
-                <div><p>This project hosts a pastor's sermons online so anyone can listen.<br>  The files are kept in AWS S3 Storage.  The techonology for the backend uses Node.js and the Amazon Web Services Software Development Kit.</p>
-                </div> 
-            </div> -->
-        </section>
-        
-        <!-------------------FORM------------------------------>
-        
-        <!--<section>-->
-            
-        <!--</section>-->
-        
-        <!-------------------Footer---------------------------->
-    
-        <footer>
-            <div>
-                <h6>Copyright &copy; 2017 | Website by H<sup>3</sup></h6>
-            </div>
-        </footer>
-        
-        
-        <script src="./js/index.js"></script>
-        <script language="javascript" type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/0.6.1/p5.js"></script>
-        <script language="javascript" src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/0.6.1/addons/p5.dom.js"></script>
-    </body>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.4/p5.min.js" defer></script>
+    <script src="./js/index.js" defer></script>
+</body>
 </html>

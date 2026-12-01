@@ -21,7 +21,7 @@ resource "aws_cloudfront_distribution" "s3_distribution" {
   is_ipv6_enabled     = true
   default_root_object = "index.html"
 
-  aliases = ["hcubedcoder.com"]
+  aliases = ["hcubedcoder.com", "www.hcubedcoder.com"]
 
   default_cache_behavior {
     allowed_methods  = ["HEAD", "GET"]
@@ -56,7 +56,7 @@ resource "aws_cloudfront_distribution" "s3_distribution" {
 
   viewer_certificate {
     minimum_protocol_version = "TLSv1.2_2021"
-    acm_certificate_arn = aws_acm_certificate.hcubedcoder.arn
-    ssl_support_method = "sni-only"
+    acm_certificate_arn      = aws_acm_certificate_validation.hcubedcoder.certificate_arn
+    ssl_support_method       = "sni-only"
   }
 }

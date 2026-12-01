@@ -27,8 +27,9 @@ resource "aws_route53_record" "www" {
 }
 
 resource "aws_acm_certificate" "hcubedcoder" {
-  domain_name       = "hcubedcoder.com"
-  validation_method = "DNS"
+  domain_name               = "hcubedcoder.com"
+  subject_alternative_names = ["www.hcubedcoder.com"]
+  validation_method         = "DNS"
 
   tags = local.default_tags
 
